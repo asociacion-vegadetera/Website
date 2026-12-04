@@ -1,14 +1,290 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#304638">
     <title>Asociación de Vega de Tera</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f0;
+            color: #26352b;
+        }
+
+        header {
+            background: #304638;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+
+        header h2 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        nav {
+            background: #24372b;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: #405b46;
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin: 0 0 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            background: #304638;
+            color: white;
+            padding: 14px 24px;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .hero .button {
+            background: white;
+            color: #304638;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 18px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(240px, 1fr)
+            );
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #e0e5df;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #606b62;
+            line-height: 1.6;
+        }
+
+        .price {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .notice {
+            background: #e8eee7;
+            border-radius: 10px;
+            padding: 18px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        footer {
+            background: #24372b;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Asociación de Vega de Tera</h1>
-    <p>Bienvenidos a nuestra página web.</p>
-    <p>Próximamente: socios, actividades y reservas.</p>
+
+<header>
+    <h2>Asociación de Vega de Tera</h2>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#socios">Socios</a>
+    <a href="#actividades">Actividades</a>
+    <a href="#asociacion">La Asociación</a>
+</nav>
+
+<section class="hero">
+    <h1>Bienvenidos a Vega de Tera</h1>
+    <p>Nuestro pueblo, nuestra gente,<br>
+    nuestro futuro.</p>
+
+    <a class="button" href="#socios">
+        Hazte socio
+    </a>
+</section>
+
+<main class="container">
+
+    <div class="notice">
+        Nueva plataforma digital de la asociación.
+        Actualmente en desarrollo.
+    </div>
+
+    <section id="socios">
+
+        <h2 class="section-title">Área de socios</h2>
+
+        <div class="grid">
+
+            <article class="card">
+                <h3>Hazte socio</h3>
+
+                <div class="price">15 € / año</div>
+
+                <p>
+                    Forma parte de nuestra asociación
+                    y participa en las actividades
+                    de nuestro pueblo.
+                </p>
+
+                <button class="button"
+                    onclick="proximamente()">
+                    Inscribirme
+                </button>
+            </article>
+
+            <article class="card">
+                <h3>Mi cuenta</h3>
+
+                <p>
+                    Accede a tu perfil, consulta
+                    el estado de tu cuota y gestiona
+                    tus reservas y pagos.
+                </p>
+
+                <button class="button"
+                    onclick="proximamente()">
+                    Iniciar sesión
+                </button>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section id="actividades">
+
+        <h2 class="section-title">
+            Próximas actividades
+        </h2>
+
+        <div class="card">
+            <h3>Calendario de actividades</h3>
+
+            <p>
+                Próximamente podrás consultar
+                todas las actividades, comprobar
+                las plazas disponibles e inscribirte
+                directamente desde nuestra web.
+            </p>
+
+            <button class="button"
+                onclick="proximamente()">
+                Ver actividades
+            </button>
+        </div>
+
+    </section>
+
+    <section id="asociacion">
+
+        <h2 class="section-title">
+            Nuestra asociación
+        </h2>
+
+        <div class="card">
+            <p>
+                La Asociación de Vega de Tera
+                trabaja para fomentar la participación,
+                la cultura, la convivencia y la vida
+                social de nuestro pueblo.
+            </p>
+
+            <p>
+                Juntos organizamos actividades,
+                encuentros y proyectos para todos
+                nuestros socios y vecinos.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    Asociación de Vega de Tera<br>
+    Zamora, España<br><br>
+    © 2026 Asociación de Vega de Tera
+</footer>
+
+<script>
+    function proximamente() {
+        alert(
+            "Esta funcionalidad estará disponible próximamente."
+        );
+    }
+</script>
+
 </body>
 </html>
