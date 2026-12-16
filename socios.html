@@ -1,5 +1,16 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#304638"><title>Socios | Asociación de Vega de Tera</title><link rel="stylesheet" href="style.css?v=6"><script src="script.js?v=7" defer></script></head><body>
 <header><a href="index.html">Asociación de Vega de Tera</a></header><nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="socios.html" aria-current="page">Socios</a><a href="actividades.html">Actividades</a><a href="asociacion.html">Proyectos y mejoras</a></nav>
-<main><h1>Área de socios</h1><p class="notice"><strong>Modo demostración</strong> · Datos ficticios. No se realizan pagos ni reservas reales. No introduzcas datos personales.</p><div id="member"></div><p><a href="admin.html">Ver panel de administración de ejemplo</a> · <button class="secondary" id="reset">Reiniciar demostración</button></p></main>
+<main><h1>Área de socios</h1><p class="notice"><strong>Modo demostración</strong> · Datos ficticios. No se realizan pagos ni reservas reales. No introduzcas datos personales.</p><article id="demo-login" style="max-width:540px;margin:20px auto;padding:24px">
+<h2>¿Ya eres socio?</h2><p>Accede a tu área personal. Utiliza únicamente datos ficticios.</p>
+<form id="demo-login-form" autocomplete="off">
+<label for="demo-email">Correo electrónico</label><input id="demo-email" type="email" placeholder="socio@example.com" autocomplete="off" style="width:100%;padding:12px;border:1px solid #aeb9ae;border-radius:7px;font:inherit">
+<label for="demo-password">Contraseña</label><input id="demo-password" type="password" placeholder="Contraseña de prueba" autocomplete="off" style="width:100%;padding:12px;border:1px solid #aeb9ae;border-radius:7px;font:inherit">
+<button type="submit" style="width:100%;margin-top:16px">Iniciar sesión</button>
+</form><button type="button" class="secondary" id="demo-forgot" style="margin-top:10px;width:100%">¿Has olvidado tu contraseña?</button>
+<p id="demo-login-message" class="notice" role="status" hidden></p>
+<hr style="border:0;border-top:1px solid #e0e5df;margin:22px 0"><h3>¿Todavía no eres socio?</h3><a class="button" href="#member">Hazte socio — 15 €/año</a>
+</article>
+<script>(()=>{const f=document.getElementById('demo-login-form'),m=document.getElementById('demo-login-message');function show(t){m.textContent=t;m.hidden=false;}f.addEventListener('submit',e=>{e.preventDefault();f.reset();show('¡Inicio de sesión simulado! En la versión definitiva, accederías a tu cuenta, tus socios familiares y tus reservas. No se ha iniciado una sesión real.');});document.getElementById('demo-forgot').addEventListener('click',()=>show('En la versión definitiva, recibirías un correo para restablecer tu contraseña. No se ha enviado ningún correo.'));})();</script>
+<div id="member"></div><p><a href="admin.html">Ver panel de administración de ejemplo</a> · <button class="secondary" id="reset">Reiniciar demostración</button></p></main>
 <footer>Asociación de Vega de Tera · Zamora, España<br>© <span id="year">2026</span> Asociación de Vega de Tera</footer></body></html>
