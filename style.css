@@ -7,3 +7,5 @@
 
 /* Imágenes locales */
 .project-photo{aspect-ratio: 2 / 1;object-fit:cover;margin-bottom:6px}.wildlife-photo{display:block;width:100%;aspect-ratio: 16 / 9;object-fit:cover;border-radius:7px;margin-bottom:12px}.image-note{font-size:12px;color:#606b62;margin:4px 0 16px}.workshop-photo{display:block;width:100%;max-width:320px;border-radius:8px;aspect-ratio:16 / 9;object-fit:cover}
+
+#join input:not([type=checkbox]){font:inherit;padding:10px;border:1px solid #aeb9ae;border-radius:7px;max-width:100%;display:block}.family-row{background:#e8eee7;padding:12px;border-radius:8px;margin:12px 0}.family-row button{padding:7px 12px}#join input[type=checkbox]{accent-color:#304638}#details .notice{margin-top:20px}
